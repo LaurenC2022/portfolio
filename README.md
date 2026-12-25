@@ -3,9 +3,9 @@
 ## Portfolio
 
 1. **Evie Digital: Product**  
-   - [Website](https://EvieDigital.com/)  / [Design with V0 by Vercel](https://v0.app/) / [Development](https://trello.com/invite/b/6a17caca2676fd5a4345ee79/ATTIe81b6456ba64807036633c3a381b82196C315658/my-trello-board)
-   - **Description:** A WordPress-based blog e-commerce platform and landing page I designed and developed that serves as a “learning in public” journal, where I openly document my skill-building journeys and monetize my original products and services.
-   - The platform is intentionally built for speed, simplicity, and efficiency using a modern, lightweight approach without unnecessary plugins. Over time, I plan to continue building content and features informed by user analytics, audience engagement, and personal interests while documenting my ongoing learning and professional growth. Agile and Scrum development ideologies and frameworks are loosely followed throughout the project to support iterative improvement, adaptability, continuous development and measurable growth.
+   - [Website](https://EvieDigital.com/) / [Designed with Figma](https://www.figma.com/design/WQo291bmL28SfB6H9p07hl/Evie-Digital?node-id=0-1&t=1vxdjqAwaFK7qH0E-1) / [Developed with Trello](https://trello.com/b/ttAaTdrk/eviedigitalcom))
+   - **Description:** Evie Digital is my business site for app development, technical consulting and math education products. I'm designing it in Figma and building it on WordPress with a lightweight block theme, without page builders or extra plugins, so it loads fast and is easy to maintain.
+   - The site combines a services page, a shop for math education products, free resources and a blog where I document what I'm learning. I work in short Agile-style iterations and plan to grow the content and features based on analytics and visitor feedback.
 
 2. **Invest in Moms for Smarter Kids**  
    - [Video Demo](https://youtu.be/_CuoAfAozsQ?si=tFwzSCvvpoZATqCe)  
